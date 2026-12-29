@@ -14,7 +14,8 @@ jobs:
           curl -fL -o mdk.zip https://maven.minecraftforge.net/net/minecraftforge/forge/1.20.1-47.4.0/forge-1.20.1-47.4.0-mdk.zip
           unzip -q mdk.zip -d mdk
           rm -rf mdk/src
-         unzip -oq mecharmor-forge-1.20.1.zip && cp -r src mdk/src
+          unzip -oq mecharmor-forge-1.20.1.zip
+          cp -r src mdk/src
           sed -i -e 's/^mod_id=.*/mod_id=mecharmor/' -e 's/^mod_name=.*/mod_name=Mech Armour/' -e 's/^mod_group_id=.*/mod_group_id=com.example.mecharmor/' mdk/gradle.properties
       - name: Build
         run: cd mdk && chmod +x gradlew && ./gradlew build --no-daemon
