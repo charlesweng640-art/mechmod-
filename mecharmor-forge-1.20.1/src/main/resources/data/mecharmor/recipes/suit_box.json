@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["IPI", "DRD", "IBI"],
+  "key": {
+    "I": {"item": "minecraft:iron_block"},
+    "P": {"item": "minecraft:piston"},
+    "D": {"item": "minecraft:diamond"},
+    "R": {"item": "minecraft:redstone_block"},
+    "B": {"item": "minecraft:dispenser"}
+  },
+  "result": {"item": "mecharmor:suit_box"}
+}

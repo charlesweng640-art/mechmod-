@@ -1,0 +1,2 @@
+{"type":"minecraft:block","pools":[{"rolls":1,"entries":[{"type":"minecraft:item","name":"mecharmor:suit_box"}],
+"conditions":[{"condition":"minecraft:block_state_property","block":"mecharmor:suit_box","properties":{"lit":"false"}},{"condition":"minecraft:survives_explosion"}]}]}

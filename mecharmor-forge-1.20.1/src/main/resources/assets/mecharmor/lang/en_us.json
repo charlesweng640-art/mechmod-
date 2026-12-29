@@ -1,0 +1,8 @@
+{
+  "block.mecharmor.suit_box": "Mechanical Suit Box",
+  "item.mecharmor.mech_helmet": "Mech Helmet",
+  "item.mecharmor.mech_chestplate": "Mech Chestplate (Turret)",
+  "item.mecharmor.mech_leggings": "Mech Leggings",
+  "item.mecharmor.mech_boots": "Mech Boots",
+  "message.mecharmor.busy": "The suit box is already deploying"
+}
